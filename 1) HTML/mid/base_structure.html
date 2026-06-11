@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Descripción de la página." />
+    <meta property="og:title" content="Título para redes sociales" />
+    <meta property="og:image" content="https://misitioweb.com/og.jpg" />
+    <link rel="canonical" href="https://misitioweb.com/pagina/" />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="stylesheet" href="/assets/css/estilos.css" />
+    <title>Título de la Página | Nombre del Sitio</title>
+</head>
+<body>
+
+    <!-- Skip link para accesibilidad -->
+    <a class="skip-link" href="#main">Saltar al contenido</a>
+
+    <header role="banner">
+        <a href="/" aria-label="Ir al inicio">
+        <img src="/assets/images/logo.svg" alt="Logo Empresa" width="140" height="40" />
+        </a>
+        <nav aria-label="Navegación principal">
+        <ul>
+            <li><a href="/" aria-current="page">Inicio</a></li>
+            <li><a href="/servicios/">Servicios</a></li>
+            <li><a href="/nosotros/">Nosotros</a></li>
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/contacto/">Contacto</a></li>
+        </ul>
+        </nav>
+        <button aria-expanded="false" aria-controls="nav-mobile" aria-label="Abrir menú">
+        ☰
+        </button>
+    </header>
+
+    <main id="main">
+
+        <!-- Hero section -->
+        <section aria-labelledby="hero-titulo">
+        <h1 id="hero-titulo">Construimos soluciones digitales</h1>
+        <p>Desarrollo web a medida para empresas que quieren crecer.</p>
+        <a href="/contacto/" role="button">Hablemos</a>
+        </section>
+
+        <!-- Servicios -->
+        <section aria-labelledby="servicios-titulo">
+        <h2 id="servicios-titulo">Nuestros servicios</h2>
+        <ul>
+            <li>
+            <article>
+                <h3>Diseño web</h3>
+                <p>Interfaces modernas y accesibles.</p>
+            </article>
+            </li>
+            <li>
+            <article>
+                <h3>Desarrollo frontend</h3>
+                <p>React, HTML, CSS y JavaScript.</p>
+            </article>
+            </li>
+        </ul>
+        </section>
+
+        <!-- Últimos artículos -->
+        <section aria-labelledby="blog-titulo">
+        <h2 id="blog-titulo">Últimas publicaciones</h2>
+        <article>
+            <header>
+            <h3><a href="/blog/guia-html/">Guía completa de HTML</a></h3>
+            <p>
+                <time datetime="2024-03-15">15 de marzo, 2024</time>
+                · <span>8 min de lectura</span>
+            </p>
+            </header>
+            <p>Aprende HTML desde cero con esta guía paso a paso...</p>
+            <a href="/blog/guia-html/">Leer más</a>
+        </article>
+        </section>
+
+    </main>
+
+    <aside aria-label="Contenido relacionado">
+        <h2>También puede interesarte</h2>
+        <ul>
+        <li><a href="/recursos/">Recursos gratuitos</a></li>
+        <li><a href="/newsletter/">Newsletter</a></li>
+        </ul>
+    </aside>
+
+    <footer role="contentinfo">
+        <nav aria-label="Navegación secundaria">
+        <a href="/privacidad/">Privacidad</a>
+        <a href="/terminos/">Términos</a>
+        <a href="/sitemap.xml">Sitemap</a>
+        </nav>
+        <address>
+        <a href="mailto:hola@empresa.com">hola@empresa.com</a>
+        </address>
+        <p><small>&copy; <time datetime="2024">2024</time> Mi Empresa. Todos los derechos reservados.</small></p>
+    </footer>
+
+    <script src="/assets/js/app.js" defer></script>
+</body>
+</html>
