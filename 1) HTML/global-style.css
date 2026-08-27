@@ -1,0 +1,63 @@
+:root{
+    --background-1: #023BE6;
+    --background-2: #01258F;
+    --background-3: #011142;
+    --background-4: #C200FF;
+    --background-5: #620080;
+    --background-6: #310040;
+
+    --text-important-1: #00DDFA;
+    --text-important-2: #FADD00;
+}
+
+#titleModule{
+    background: #0551F2;
+    font-size: 30px;
+    font-weight: 800;
+    text-align: center;
+}
+
+h1, h2, h3, h4, h5, h6{
+    border: none;
+    border-radius: 10px;
+    padding: 2px 5px;
+
+    color: #fff;
+    font-size: 23px;
+    font-weight: 400;
+}
+
+h1{
+    background: var(--background-1);
+    font-size: 25px;
+    font-weight: 500;
+}
+h2{
+    background: var(--background-2);
+}
+h3{
+    background: var(--background-3);
+}
+h4{
+    background: var(--background-4);
+}
+h5{
+    background: var(--background-5);
+}
+h6{
+    background: var(--background-6);
+}
+
+h1, h2, h3{
+    width: 100%;
+}
+h4, h5, h6{
+    width: fit-content;
+}
+
+strong{
+    color: var(--text-important-1);
+}
+th{
+    color: var(--text-important-2);
+}
